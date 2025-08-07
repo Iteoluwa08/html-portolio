@@ -1,0 +1,22 @@
+html{
+    background-image: url(./IMG-20210514-WA0039_1.jpg);
+    background-size: 680px;
+}
+
+body{
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 13pt;
+    margin: 0px;
+    text-align: left;
+}
+h1{
+    margin: 0px;
+    padding: 0px;
+}
+
+ol{
+    margin: 0px;
+    padding: 7px 30px;
+    border: 1px solid aqua;
+}
